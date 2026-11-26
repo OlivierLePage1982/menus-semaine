@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "jours": [
+    { "id": "lundi", "libelle": "Lundi", "durees_autorisees": ["court"] },
+    { "id": "mardi", "libelle": "Mardi", "durees_autorisees": ["court", "moyen", "long"] },
+    { "id": "mercredi", "libelle": "Mercredi", "durees_autorisees": ["court", "moyen", "long"] },
+    { "id": "jeudi", "libelle": "Jeudi", "durees_autorisees": ["court", "moyen", "long"] },
+    { "id": "vendredi", "libelle": "Vendredi", "durees_autorisees": ["court", "moyen"] },
+    { "id": "samedi", "libelle": "Samedi", "durees_autorisees": ["court", "moyen", "long"] },
+    { "id": "dimanche", "libelle": "Dimanche", "durees_autorisees": ["court"] }
+  ]
+}
