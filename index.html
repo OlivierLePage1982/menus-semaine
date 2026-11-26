@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#243d35">
+  <meta name="description" content="Générez simplement vos menus de la semaine.">
+  <title>Mes menus de la semaine</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🍽️</span>
+        <div>
+          <h1>Mes menus</h1>
+          <p>Une semaine de repas, en un tirage</p>
+        </div>
+      </div>
+      <span class="week-pill">SEMAINE</span>
+    </header>
+
+    <section class="intro">
+      <div>
+        <p class="eyebrow">LUNDI AU DIMANCHE</p>
+        <h2>Mon menu de la semaine</h2>
+        <p class="week-date" id="week-label">Semaine en cours</p>
+      </div>
+      <button class="button button-secondary button-small" id="clear-locks" type="button" title="Déverrouiller tous les jours">
+        <span aria-hidden="true">🔓</span><span class="desktop-label">Tout déverrouiller</span>
+      </button>
+    </section>
+
+    <section class="menu-list" id="menu-list" aria-live="polite">
+      <div class="empty-state">
+        <div class="empty-icon">🥕</div>
+        <h3>Votre semaine vous attend</h3>
+        <p>Ajoutez vos recettes dans <code>data/recettes.json</code>, puis lancez le tirage.</p>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button class="button button-primary" id="draw-week" type="button">
+        <span aria-hidden="true">⤨</span> Tirer au sort ma semaine
+      </button>
+      <p class="hint">Les jours verrouillés sont conservés lors d'un nouveau tirage.</p>
+    </section>
+
+    <footer class="footer">
+      <span>Vos menus sont enregistrés automatiquement sur cet appareil.</span>
+      <button id="reset-week" class="text-button" type="button">Effacer le menu</button>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
