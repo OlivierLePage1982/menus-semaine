@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "categories": {
+    "duree": {
+      "libelle": "Durée",
+      "valeurs": [
+        { "id": "court", "libelle": "Court", "couleur": "#78A98B" },
+        { "id": "moyen", "libelle": "Moyen", "couleur": "#D9A441" },
+        { "id": "long", "libelle": "Long", "couleur": "#D77A65" }
+      ]
+    }
+  }
+}
