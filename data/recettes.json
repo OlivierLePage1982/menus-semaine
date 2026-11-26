@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "recettes": [
+    {
+      "id": "1",
+      "nom": "Flammekueche",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "2",
+      "nom": "Mafé sénégalais",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "3",
+      "nom": "Harira marocaine",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "4",
+      "nom": "Wonderpot Pasta",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "5",
+      "nom": "Chili sin carne + Riz/Blé",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "6",
+      "nom": "Chili con carne + Riz/Blé",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "7",
+      "nom": "Chakalaka",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "8",
+      "nom": "Butter Chicken + Riz/Blé",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "9",
+      "nom": "Steaks hachés + Haricots verts",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "10",
+      "nom": "Dal de lentilles corail + Riz/Blé",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "11",
+      "nom": "Pâtes au pesto",
+      "duree": "court",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "12",
+      "nom": "Pâtes bolognaise",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "13",
+      "nom": "Pâtes bolognaise lentilles",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "14",
+      "nom": "Oeufs au plat + Rostis + Palets de légumes",
+      "duree": "court",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "15",
+      "nom": "Nouilles sautées + Poireaux + Tofu",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "16",
+      "nom": "Sancocho poulet & porc",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "17",
+      "nom": "Soupe orange + Croutons + Chips de bacon",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "18",
+      "nom": "Wraps mexicains",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "19",
+      "nom": "Paupiettes porc + Petits pois/Carottes/Lentilles",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "20",
+      "nom": "Filet mignon + Poêlée de haricots verts/oignons",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "21",
+      "nom": "Merguez + Frites",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "22",
+      "nom": "Galettes complètes",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "23",
+      "nom": "Soupe courgettes/pommes de terre/oignons",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    }
+    ,
+    {
+      "id": "24",
+      "nom": "Moussaka à la courgette",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "25",
+      "nom": "Gnocchis sauce tomate + Chips de chorizo",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "26",
+      "nom": "Soupe orange carottes/patates douces + Croutons",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    }
+    ,
+    {
+      "id": "27",
+      "nom": "Cassoulet light",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "28",
+      "nom": "Pizzas maison",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "29",
+      "nom": "Escalopes de dinde à la crème + Rostis",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+    ,
+    {
+      "id": "30",
+      "nom": "Gratin de crozets, saucisses et comté",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "31",
+      "nom": "Ratatouille + Riz",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "32",
+      "nom": "Quiche au chorizo + Tarte aux oignons",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "33",
+      "nom": "Pâtes carbonara à la Malo",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "34",
+      "nom": "Gnocchis carbonara",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "35",
+      "nom": "Oeufs au plat + Haricots verts + Pommes noisette",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "36",
+      "nom": "Rougail saucisses + Riz",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "37",
+      "nom": "Korma de légumes aux amandes + Riz",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "38",
+      "nom": "Poêlée de saucisses, pommes de terre et fromage",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "39",
+      "nom": "Salade de blé, tomate, thon, oeuf, concombre et fromage",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "40",
+      "nom": "Gaufres salées, julienne de légumes",
+      "duree": "long",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "41",
+      "nom": "Quiche lorraine + Quiche au thon",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    }
+  ]
+}
