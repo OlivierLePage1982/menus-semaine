@@ -160,12 +160,6 @@ async function initialiser() {
     }
   });
 
-  $("#clear-locks").addEventListener("click", () => {
-    verrous.clear();
-    rendre();
-    afficherToast("Tous les jours sont déverrouillés.");
-  });
-
   $("#reset-week").addEventListener("click", () => {
     if (!menu.length) return;
     if (!window.confirm("Effacer le menu enregistré pour cette semaine ?")) return;
