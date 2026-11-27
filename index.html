@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#243d35">
   <meta name="description" content="Générez simplement vos menus de la semaine.">
-  <title>Mes menus de la semaine</title>
+  <title>Mes menus</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,23 +13,12 @@
     <header class="topbar">
       <div class="brand">
         <span class="brand-icon" aria-hidden="true">🍽️</span>
-        <div>
-          <h1>Mes menus</h1>
-          <p>Une semaine de repas, en un tirage</p>
-        </div>
+        <h1>Mes menus</h1>
       </div>
-      <span class="week-pill">SEMAINE</span>
     </header>
 
     <section class="intro">
-      <div>
-        <p class="eyebrow">LUNDI AU DIMANCHE</p>
-        <h2>Mon menu de la semaine</h2>
-        <p class="week-date" id="week-label">Semaine en cours</p>
-      </div>
-      <button class="button button-secondary button-small" id="clear-locks" type="button" title="Déverrouiller tous les jours">
-        <span aria-hidden="true">🔓</span><span class="desktop-label">Tout déverrouiller</span>
-      </button>
+      <p class="week-date" id="week-label">Semaine en cours</p>
     </section>
 
     <section class="menu-list" id="menu-list" aria-live="polite">
