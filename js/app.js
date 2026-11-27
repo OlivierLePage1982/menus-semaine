@@ -42,9 +42,9 @@ function rendre() {
   if (!menu.length) {
     menuElement.innerHTML = `
       <div class="empty-state">
-        <div class="empty-icon">🥕</div>
-        <h3>Votre semaine vous attend</h3>
-        <p>Ajoutez vos recettes dans <code>data/recettes.json</code>, puis lancez le tirage.</p>
+        <div class="empty-icon">🥕🍕🥘</div>
+        <h3>Votre semaine vous attend !</h3>
+        <p>Lancez le tirage 🎲</p>
       </div>`;
     return;
   }
