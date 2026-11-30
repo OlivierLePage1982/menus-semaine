@@ -115,7 +115,7 @@
     },
     {
       "id": "15",
-      "nom": "Nouilles sautées + Poireaux + Tofu",
+      "nom": "Nouilles sautées + Poireaux + Tofu + Cacahuètes",
       "duree": "moyen",
       "tags": [
         "sans-viande"
@@ -276,7 +276,7 @@
     },
     {
       "id": "34",
-      "nom": "Gnocchis carbonara",
+      "nom": "Gnocchis carbonara à la Malo",
       "duree": "moyen",
       "tags": [
         "viande"
@@ -336,6 +336,190 @@
       "duree": "moyen",
       "tags": [
         "viande"
+      ]
+    },
+    {
+      "id": "42",
+      "nom": "Kapusniak - Soupe ukrainienne au chou + Orge perlée",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "43",
+      "nom": "Kafta bil Sanieh (Liban)",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "44",
+      "nom": "Lobio (Géorgie) + Riz + Tomates/Concombre",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "45",
+      "nom": "Massaman Curry (Thaïlande)",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "46",
+      "nom": "Fiskesuppe (Norvège, Soupe de poissons & légumes)",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande", "poisson"
+      ]
+    },
+    {
+      "id": "47",
+      "nom": "Giouvetsi (Grèce) + Salade grecque + Légumes rôtis",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "48",
+      "nom": "Dakdoritang (Corée du Sud) + Riz/Légumes vapeur",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "49",
+      "nom": "Pelau (Trinité-et-Tobago)",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "50",
+      "nom": "Arroz Chaufa (Pérou)",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "51",
+      "nom": "Mercimek Corbasi (Turquie, Soupe de lentilles/pommes de terre)",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "52",
+      "nom": "Brown Stew Chicken (Jamaïque) + Riz/Plantain/Légumes verts",
+      "duree": "long",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "53",
+      "nom": "Moqueca de Peixe (Brésil) + Riz",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande", "poisson"
+      ]
+    },
+    {
+      "id": "54",
+      "nom": "Red Red (Ghana) + Riz/Plantain",
+      "duree": "long",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "55",
+      "nom": "Butternuts farcis aux légumes et quinoa",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
+      ]
+    },
+    {
+      "id": "56",
+      "nom": "Gratin de raviolis",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "57",
+      "nom": "Khoresh Fesenjan (Iran, Ragoût poulet/noix/grenade)",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "58",
+      "nom": "Couscous poulet/merguez/légumes",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "59",
+      "nom": "Gratin de courgettes aux lardons",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "60",
+      "nom": "Burger maison + Patates au four",
+      "duree": "moyen",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "61",
+      "nom": "Hot-dogs + Chips",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "62",
+      "nom": "Escalopes de dinde à la crème + Purées verte & orange",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "63",
+      "nom": "Croque-Madame Raclette + Salade",
+      "duree": "court",
+      "tags": [
+        "viande"
+      ]
+    },
+    {
+      "id": "64",
+      "nom": "Soupe de légumes verts",
+      "duree": "moyen",
+      "tags": [
+        "sans-viande"
       ]
     }
   ]
